@@ -103,6 +103,8 @@ class Simulator:
         self.push_event(start_time, {'type': 'simulation_start'})
         for job in self.workload_info['jobs']:
             job = dict(job)
+            if 'job_id' not in job and 'id' in job:
+                job['job_id'] = job['id']
             job['type'] = 'arrival'
             timestamp = job['subtime'] + start_time
             self.push_event(timestamp, job)

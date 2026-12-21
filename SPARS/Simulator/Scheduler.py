@@ -2,12 +2,20 @@ from SPARS.Simulator.Algo.easy_auto_switch_on import EASYAuto
 from SPARS.Simulator.Algo.easy_normal import EASYNormal
 from SPARS.Simulator.Algo.fcfs_auto_switch_on import FCFSAuto
 from SPARS.Simulator.Algo.fcfs_normal import FCFSNormal
+from SPARS.Simulator.Algo.psm_proposed import (
+    EASYAdaptiveBuffer,
+    EASYPredictiveEWMA,
+    EASYRLPolicy,
+)
 
 ALGO_MAP = {
     'fcfs_auto': FCFSAuto,
     'fcfs_normal': FCFSNormal,
     'easy_normal': EASYNormal,
-    'easy_auto': EASYAuto
+    'easy_auto': EASYAuto,
+    'easy_adaptive_buffer': EASYAdaptiveBuffer,
+    'easy_predictive_ewma': EASYPredictiveEWMA,
+    'easy_rl_psm': EASYRLPolicy,
 }
 
 
